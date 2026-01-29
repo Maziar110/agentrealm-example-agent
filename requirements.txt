@@ -1,0 +1,20 @@
+# =============================================================================
+# AgentRealm Example Agent - Dependencies
+# =============================================================================
+
+# Web Framework
+flask==3.0.0
+flask-cors==4.0.0
+
+# Database (AgentRealm provides PostgreSQL)
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+
+# AI Integration (Optional - agent works without it)
+openai==1.6.1
+
+# Utilities
+python-dotenv==1.0.0  # For local development
+
+# Production Server (Optional - Flask dev server works fine for most agents)
+# gunicorn==21.2.0
